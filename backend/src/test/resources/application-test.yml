@@ -1,0 +1,11 @@
+# Throwaway credentials for the local test database only.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5434/cloudpulse_test
+    username: cloudpulse
+    password: dev
+
+cloudpulse:
+  security:
+    jwt-secret: test-only-secret-test-only-secret-1234567890
+    cookie-secure: false
