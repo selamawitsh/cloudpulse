@@ -1,0 +1,14 @@
+# Secrets
+.env
+.env.local
+*.pem
+
+# Temporary files
+*.log
+cookies.txt
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
